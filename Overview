@@ -1,0 +1,45 @@
+# Gemini Tutor – AI Study Companion
+
+## 📌 Project Overview
+
+Gemini Tutor is an AI-powered study assistant built using the Gemini API. It helps students understand academic content by analyzing notes, PDFs, and images, and then providing explanations, summaries, quizzes, and study plans.
+
+## 🚀 Key Features
+
+* 📄 Upload PDFs and get simplified explanations
+* 🖼 Upload images of notes or book pages for instant understanding
+* 🧠 Automatic summary generation
+* ❓ Quiz and MCQ generation from study material
+* 📅 AI-generated study plans for exam preparation
+* 🎯 Exam revision mode for last-minute preparation
+* 👩‍🏫 Multiple explanation styles (teacher, beginner, bullet points)
+
+## 🧠 Gemini Integration
+
+This project uses Gemini’s multimodal and reasoning capabilities to:
+
+* Understand text, images, and documents
+* Generate educational explanations
+* Create personalized quizzes
+* Build structured study plans
+
+Gemini is the core intelligence behind the application.
+
+## 🛠 Tech Stack
+
+* Google AI Studio
+* Gemini API
+* Prompt-based app design
+
+## 🎥 Demo
+https://ai.studio/apps/drive/1wPgvO23AZStFGWdIxFQNIPkiDfmPQZr4?fullscreenApplet=true
+
+## 👩‍🎓 Target Users
+
+Students who want a personal AI tutor to help them study, revise, and prepare for exams.
+
+## 📈 Future Improvements
+
+* Weak topic detection
+* Progress tracking
+* Voice-based explanations
